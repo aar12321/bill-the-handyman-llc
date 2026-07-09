@@ -1,0 +1,37 @@
+{
+  "business": "Bill the Handyman LLC",
+  "vertical": "services",
+  "category": "Handyman",
+  "city": "Clearwater FL",
+  "slug": "bill-the-handyman-llc",
+  "art_direction": "Steel blue trades look; trustworthy industrial sans",
+  "theme_key": "steel-blue",
+  "layout_variant": 1,
+  "colors": {
+    "ink": "#121820",
+    "paper": "#F5F7FA",
+    "accent": "#2B6CB0",
+    "secondary": "#ED8936"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(727) 488-4466",
+    "address": "800 Glen Oak Ave E, Clearwater FL 33759",
+    "email": "Your_handyman@aol.com"
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
